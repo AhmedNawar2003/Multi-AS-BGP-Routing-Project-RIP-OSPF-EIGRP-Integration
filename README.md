@@ -1,8 +1,5 @@
 # Multi-AS BGP Routing Project | RIP, OSPF & EIGRP Integration
 
-<img src="BGP Assingmrnt.png"
-     alt="Multi-AS-BGP-Routing-Project-RIP-OSPF-EIGRP-Integration"
-     width="100%"/>
 
 ## 📌 Project Overview
 
@@ -16,7 +13,9 @@ The network was designed and implemented in **GNS3** using Cisco routers.
 
 ## 🏗️ Network Topology
 
-![Multi-AS BGP Network Topology](Topology/BGP-Topology.png)
+<img src="BGP Assingmrnt.png"
+     alt="Multi-AS-BGP-Routing-Project-RIP-OSPF-EIGRP-Integration"
+     width="100%"/>
 
 The topology consists of three Autonomous Systems:
 
